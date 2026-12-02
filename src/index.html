@@ -8,12 +8,20 @@
 
   <main id="main">
     <section class="hero">
-      <img class="hero__image"
-        src="/src/img/hero-1920.jpg"
-        srcset="/src/img/hero-960.jpg 960w, /src/img/hero-1920.jpg 1920w"
-        sizes="100vw"
-        alt="Mesa larga de piedra con mezze griego: tzatziki en un cuenco azul, ensalada con feta, pan de pita y aceitunas"
-        width="1920" height="1071">
+      <picture>
+        <source type="image/avif"
+          srcset="/src/img/hero-960.jpg?as=avif 960w, /src/img/hero-1920.jpg?as=avif 1920w"
+          sizes="100vw">
+        <source type="image/webp"
+          srcset="/src/img/hero-960.jpg?as=webp 960w, /src/img/hero-1920.jpg?as=webp 1920w"
+          sizes="100vw">
+        <img class="hero__image"
+          src="/src/img/hero-1920.jpg"
+          srcset="/src/img/hero-960.jpg 960w, /src/img/hero-1920.jpg 1920w"
+          sizes="100vw"
+          alt="Mesa larga de piedra con mezze griego: tzatziki en un cuenco azul, ensalada con feta, pan de pita y aceitunas"
+          width="1920" height="1071">
+      </picture>
       <div class="container hero__content">
         <div class="hero__panel">
           <h1>El Olivo Azul</h1>
