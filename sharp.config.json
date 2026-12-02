@@ -1,3 +1,9 @@
 {
-    "quality": 80
+  "quality": 80,
+  "webp": {
+    "quality": 75
+  },
+  "avif": {
+    "quality": 50
   }
+}
