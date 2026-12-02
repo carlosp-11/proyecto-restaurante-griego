@@ -38,12 +38,20 @@
         <p>Servimos cada plato en vajilla artesanal de borde azul, pintada a mano, porque la mesa también forma parte de la receta.</p>
         <a href="/categoria/">Descubre todos nuestros platos</a>
       </div>
-      <img class="intro__image"
-        src="/src/img/olive-oil-1200.jpg"
-        srcset="/src/img/olive-oil-600.jpg 600w, /src/img/olive-oil-1200.jpg 1200w"
-        sizes="(min-width: 1024px) 50vw, 100vw"
-        alt="Aceite de oliva virgen extra en un cuenco azul junto a pan de masa madre, aceitunas y una rama de olivo"
-        width="1200" height="805" loading="lazy">
+      <picture>
+        <source type="image/avif"
+          srcset="/src/img/olive-oil-600.jpg?as=avif 600w, /src/img/olive-oil-1200.jpg?as=avif 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw">
+        <source type="image/webp"
+          srcset="/src/img/olive-oil-600.jpg?as=webp 600w, /src/img/olive-oil-1200.jpg?as=webp 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw">
+        <img class="intro__image"
+          src="/src/img/olive-oil-1200.jpg"
+          srcset="/src/img/olive-oil-600.jpg 600w, /src/img/olive-oil-1200.jpg 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw"
+          alt="Aceite de oliva virgen extra en un cuenco azul junto a pan de masa madre, aceitunas y una rama de olivo"
+          width="1200" height="805" loading="lazy">
+      </picture>
     </section>
 
     <section class="featured" aria-labelledby="featured-title">
@@ -88,27 +96,51 @@
         <p class="place__lead">Un comedor de paredes encaladas, una terraza bajo la parra y una cocina abierta.</p>
         <div class="place__gallery">
           <figure>
-            <img src="/src/img/dining-room-1200.jpg"
-              srcset="/src/img/dining-room-600.jpg 600w, /src/img/dining-room-1200.jpg 1200w"
-              sizes="(min-width: 768px) 33vw, 100vw"
-              alt="Comedor con paredes blancas, vigas de madera y mesas puestas; al fondo, un olivo en el patio"
-              width="1200" height="805" loading="lazy">
+            <picture>
+              <source type="image/avif"
+                srcset="/src/img/dining-room-600.jpg?as=avif 600w, /src/img/dining-room-1200.jpg?as=avif 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <source type="image/webp"
+                srcset="/src/img/dining-room-600.jpg?as=webp 600w, /src/img/dining-room-1200.jpg?as=webp 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <img src="/src/img/dining-room-1200.jpg"
+                srcset="/src/img/dining-room-600.jpg 600w, /src/img/dining-room-1200.jpg 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw"
+                alt="Comedor con paredes blancas, vigas de madera y mesas puestas; al fondo, un olivo en el patio"
+                width="1200" height="805" loading="lazy">
+            </picture>
             <figcaption>El comedor</figcaption>
           </figure>
           <figure>
-            <img src="/src/img/terrace-1200.jpg"
-              srcset="/src/img/terrace-600.jpg 600w, /src/img/terrace-1200.jpg 1200w"
-              sizes="(min-width: 768px) 33vw, 100vw"
-              alt="Terraza bajo una pérgola de cañas con mesas de madera y un olivo centenario en el centro"
-              width="1200" height="669" loading="lazy">
+            <picture>
+              <source type="image/avif"
+                srcset="/src/img/terrace-600.jpg?as=avif 600w, /src/img/terrace-1200.jpg?as=avif 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <source type="image/webp"
+                srcset="/src/img/terrace-600.jpg?as=webp 600w, /src/img/terrace-1200.jpg?as=webp 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <img src="/src/img/terrace-1200.jpg"
+                srcset="/src/img/terrace-600.jpg 600w, /src/img/terrace-1200.jpg 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw"
+                alt="Terraza bajo una pérgola de cañas con mesas de madera y un olivo centenario en el centro"
+                width="1200" height="669" loading="lazy">
+            </picture>
             <figcaption>La terraza</figcaption>
           </figure>
           <figure>
-            <img src="/src/img/kitchen-1200.jpg"
-              srcset="/src/img/kitchen-600.jpg 600w, /src/img/kitchen-1200.jpg 1200w"
-              sizes="(min-width: 768px) 33vw, 100vw"
-              alt="Cocina abierta con cazos de cobre, hierbas secas colgadas y un cocinero emplatando"
-              width="1200" height="805" loading="lazy">
+            <picture>
+              <source type="image/avif"
+                srcset="/src/img/kitchen-600.jpg?as=avif 600w, /src/img/kitchen-1200.jpg?as=avif 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <source type="image/webp"
+                srcset="/src/img/kitchen-600.jpg?as=webp 600w, /src/img/kitchen-1200.jpg?as=webp 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw">
+              <img src="/src/img/kitchen-1200.jpg"
+                srcset="/src/img/kitchen-600.jpg 600w, /src/img/kitchen-1200.jpg 1200w"
+                sizes="(min-width: 768px) 33vw, 100vw"
+                alt="Cocina abierta con cazos de cobre, hierbas secas colgadas y un cocinero emplatando"
+                width="1200" height="805" loading="lazy">
+            </picture>
             <figcaption>La cocina</figcaption>
           </figure>
         </div>
@@ -116,12 +148,20 @@
     </section>
 
     <section class="table container" aria-labelledby="table-title">
-      <img class="table__image"
-        src="/src/img/diners-table-1200.jpg"
-        srcset="/src/img/diners-table-600.jpg 600w, /src/img/diners-table-1200.jpg 1200w"
-        sizes="(min-width: 1024px) 50vw, 100vw"
-        alt="Un grupo de amigos comparte mezze en una mesa de madera: pita, tzatziki y vino blanco"
-        width="1200" height="805" loading="lazy">
+      <picture>
+        <source type="image/avif"
+          srcset="/src/img/diners-table-600.jpg?as=avif 600w, /src/img/diners-table-1200.jpg?as=avif 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw">
+        <source type="image/webp"
+          srcset="/src/img/diners-table-600.jpg?as=webp 600w, /src/img/diners-table-1200.jpg?as=webp 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw">
+        <img class="table__image"
+          src="/src/img/diners-table-1200.jpg"
+          srcset="/src/img/diners-table-600.jpg 600w, /src/img/diners-table-1200.jpg 1200w"
+          sizes="(min-width: 1024px) 50vw, 100vw"
+          alt="Un grupo de amigos comparte mezze en una mesa de madera: pita, tzatziki y vino blanco"
+          width="1200" height="805" loading="lazy">
+      </picture>
       <div class="table__text">
         <h2 id="table-title">La mesa compartida</h2>
         <p>En Grecia se come compartiendo. Por eso nuestra carta está pensada para pedir varios platos al centro y probar un poco de todo: un tzatziki, una ensalada con su bloque de feta, unas hojas de parra rellenas y, después, algo de la brasa.</p>
