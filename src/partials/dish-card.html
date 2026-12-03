@@ -1,5 +1,16 @@
 <article class="dish-card" id="{{ image }}" data-type="{{ type }}">
-  <img class="dish-card__image" src="/src/img/{{ image }}-600.jpg" alt="{{ alt }}" width="600" height="448" loading="lazy">
+  <picture>
+    <source type="image/avif"
+      srcset="/src/img/{{ image }}-600.jpg?as=avif&width=300 300w, /src/img/{{ image }}-600.jpg?as=avif 600w"
+      sizes="(min-width: 1440px) 360px, (min-width: 1024px) 29vw, (min-width: 768px) 45vw, 90vw">
+    <source type="image/webp"
+      srcset="/src/img/{{ image }}-600.jpg?as=webp&width=300 300w, /src/img/{{ image }}-600.jpg?as=webp 600w"
+      sizes="(min-width: 1440px) 360px, (min-width: 1024px) 29vw, (min-width: 768px) 45vw, 90vw">
+    <img class="dish-card__image" src="/src/img/{{ image }}-600.jpg"
+      srcset="/src/img/{{ image }}-600.jpg?width=300 300w, /src/img/{{ image }}-600.jpg 600w"
+      sizes="(min-width: 1440px) 360px, (min-width: 1024px) 29vw, (min-width: 768px) 45vw, 90vw"
+      alt="{{ alt }}" width="600" height="448" loading="lazy">
+  </picture>
   <div class="dish-card__body">
     <p class="dish-card__type">{{ typeLabel }}</p>
     <h3 class="dish-card__title">{{ title }}</h3>
