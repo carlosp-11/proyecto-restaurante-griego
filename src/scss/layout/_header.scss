@@ -55,6 +55,7 @@
   font-family: $font-nav;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: $space-xs $space-sm;
   padding: 0;
   list-style: none;
@@ -67,18 +68,29 @@
     border-bottom: 2px solid transparent;
     transition: color 0.2s, border-color 0.2s;
 
-    &:hover {
+    &:hover,
+    &[aria-current="page"],
+    &[aria-current="true"] {
       color: $blue;
       border-bottom-color: $blue;
     }
   }
 }
 
-// Booking link stands out a bit from the rest
+// Booking link looks like a small outlined button, so it is not mistaken
+// for the current page underline
 .main-nav__list .main-nav__cta {
+  padding: $space-xs $space-sm;
   color: $blue;
-  font-weight: 400;
-  border-bottom-color: $blue;
+  border: 2px solid $blue;
+  border-radius: 4px;
+  transition: color 0.2s, background-color 0.2s;
+
+  &:hover,
+  &[aria-current="page"] {
+    color: $white;
+    background-color: $blue;
+  }
 }
 
 // Dishes submenu. Without JS it is just a nested list that is always visible
@@ -196,12 +208,19 @@
 
   .main-nav__list {
     flex-direction: column;
+    align-items: stretch;
     gap: 0;
 
     a {
       display: block;
       min-height: 44px;
       padding: $space-xs 0;
+    }
+
+    .main-nav__cta {
+      display: inline-block;
+      margin: $space-xs 0;
+      padding: $space-xs $space-sm;
     }
   }
 
@@ -244,6 +263,7 @@
 
     .main-nav__list {
       flex-direction: row;
+      align-items: center;
       gap: $space-xs $space-sm;
 
       a {
