@@ -35,11 +35,8 @@
   align-items: center;
   gap: $space-sm;
 
-  picture {
-    flex-shrink: 0;
-  }
-
   img {
+    flex-shrink: 0;
     width: 152px;
     height: 152px;
   }

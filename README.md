@@ -62,7 +62,8 @@ En `src/img` solo están los originales. Parcel los optimiza con **sharp** al co
 
 - `sharp.config.json` fija la calidad por formato: JPG 80, WebP 75 y AVIF 50.
 - En el HTML, los parámetros de la URL piden cada variante: `foto.jpg?as=avif&width=600`.
-- Cada imagen va en un `<picture>` con fuentes AVIF y WebP y el JPG o PNG como respaldo.
+- Cada foto va en un `<picture>` con fuentes AVIF y WebP y el JPG como respaldo.
+- Los sellos del logo se sirven solo en PNG: sharp los reduce a paleta y pesan menos que en WebP.
 
 Técnicas responsive que se usan:
 
