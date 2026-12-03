@@ -16,7 +16,8 @@
     "parcel:build": "parcel build",
     "clean": "rimraf dist .parcel-cache",
     "start": "npm-run-all clean parcel:dev",
-    "build": "npm-run-all clean parcel:build"
+    "build": "npm-run-all clean parcel:build",
+    "crop": "node scripts/crop-featured.mjs"
   },
   "browserslist": {
     "production": [
