@@ -9,7 +9,9 @@
 }
 
 .dishes-carousel {
-  padding-bottom: $space-xs;
+  // Swiper hides the overflow: leave room for the lifted card and its shadow
+  padding-top: $space-xs;
+  padding-bottom: $space-md;
 
   .swiper-slide {
     height: auto;
