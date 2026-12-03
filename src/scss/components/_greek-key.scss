@@ -1,0 +1,18 @@
+@use '../abstracts/variables' as *;
+
+// Decorative greek key band between the hero and the first section
+.greek-key {
+  margin-top: $space-md;
+}
+
+.greek-key__svg {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  height: auto;
+  margin: 0 auto;
+  fill: none;
+  stroke: $blue;
+  stroke-width: 3;
+  stroke-linecap: square;
+}
