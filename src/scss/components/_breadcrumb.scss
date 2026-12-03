@@ -15,3 +15,9 @@
     color: $olive;
   }
 }
+
+// WCAG 2.2 (2.5.8): at least 24px high so they are easy to hit on touch screens
+.breadcrumb a {
+  display: inline-block;
+  padding: 0.25rem 0;
+}
