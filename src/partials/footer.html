@@ -1,7 +1,13 @@
 <footer class="site-footer">
   <div class="container site-footer__inner">
     <div class="site-footer__brand">
-      <img src="/src/img/logo-sello-blanco.png" alt="" width="152" height="152">
+      <picture>
+        <source type="image/webp"
+          srcset="/src/img/logo-sello-blanco.png?as=webp&width=152 1x, /src/img/logo-sello-blanco.png?as=webp&width=304 2x, /src/img/logo-sello-blanco.png?as=webp&width=456 3x">
+        <img src="/src/img/logo-sello-blanco.png?width=152"
+          srcset="/src/img/logo-sello-blanco.png?width=304 2x, /src/img/logo-sello-blanco.png?width=456 3x"
+          alt="" width="152" height="152" loading="lazy">
+      </picture>
       <p>
         <strong>El Olivo Azul</strong><br>
         Cocina griega de autor
