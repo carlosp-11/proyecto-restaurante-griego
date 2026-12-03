@@ -14,6 +14,24 @@
   object-fit: cover;
 }
 
+// Only cards with a link react, so a static card never looks clickable
+@media (prefers-reduced-motion: no-preference) {
+  .dish-card,
+  .dish-card__image {
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+  }
+
+  .dish-card:has(.dish-card__link):hover,
+  .dish-card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba($blue-dark, 0.15);
+
+    .dish-card__image {
+      transform: scale(1.05);
+    }
+  }
+}
+
 .dish-card__body {
   padding: $space-sm;
 
