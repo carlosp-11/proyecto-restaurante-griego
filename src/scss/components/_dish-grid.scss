@@ -19,3 +19,18 @@
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+// A card that comes back after filtering goes from display: none to visible,
+// which restarts the animation, so it fades in instead of popping up
+@media (prefers-reduced-motion: no-preference) {
+  .dish-grid > li {
+    animation: fade-in 0.4s ease-out;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
