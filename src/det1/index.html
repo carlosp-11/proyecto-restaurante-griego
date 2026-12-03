@@ -23,11 +23,37 @@
       </header>
 
       <figure class="detail__featured">
-        <img src="/src/img/moussaka-1200.jpg"
-          srcset="/src/img/moussaka-600.jpg 600w, /src/img/moussaka-1200.jpg 1200w"
-          sizes="(min-width: 1200px) 1136px, 100vw"
-          alt="Fuente redonda de barro con la musaka recién gratinada; falta una ración y se ven las capas de berenjena, carne y bechamel"
-          width="1200" height="896">
+        <picture>
+          <source media="(min-width: 1024px)" type="image/avif"
+            srcset="/src/img/moussaka-wide.jpg?as=avif&width=800 800w, /src/img/moussaka-wide.jpg?as=avif&width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 1024px)" type="image/webp"
+            srcset="/src/img/moussaka-wide.jpg?as=webp&width=800 800w, /src/img/moussaka-wide.jpg?as=webp&width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 1024px)"
+            srcset="/src/img/moussaka-wide.jpg?width=800 800w, /src/img/moussaka-wide.jpg?width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 768px)" type="image/avif"
+            srcset="/src/img/moussaka-1200.jpg?as=avif&width=800 800w, /src/img/moussaka-1200.jpg?as=avif&width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source media="(min-width: 768px)" type="image/webp"
+            srcset="/src/img/moussaka-1200.jpg?as=webp&width=800 800w, /src/img/moussaka-1200.jpg?as=webp&width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source media="(min-width: 768px)"
+            srcset="/src/img/moussaka-1200.jpg?width=800 800w, /src/img/moussaka-1200.jpg?width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source type="image/avif"
+            srcset="/src/img/moussaka-square.jpg?as=avif&width=450 450w, /src/img/moussaka-square.jpg?as=avif&width=896 896w"
+            sizes="100vw" width="896" height="896">
+          <source type="image/webp"
+            srcset="/src/img/moussaka-square.jpg?as=webp&width=450 450w, /src/img/moussaka-square.jpg?as=webp&width=896 896w"
+            sizes="100vw" width="896" height="896">
+          <img src="/src/img/moussaka-square.jpg"
+            srcset="/src/img/moussaka-square.jpg?width=450 450w, /src/img/moussaka-square.jpg 896w"
+            sizes="100vw"
+            alt="Fuente redonda de barro con la musaka recién gratinada; falta una ración y se ven las capas de berenjena, carne y bechamel"
+            width="896" height="896">
+        </picture>
         <figcaption>La musaka sale del horno en su fuente de barro y reposa antes de cortarla.</figcaption>
       </figure>
 

@@ -23,11 +23,37 @@
       </header>
 
       <figure class="detail__featured">
-        <img src="/src/img/souvlaki-1200.jpg"
-          srcset="/src/img/souvlaki-600.jpg 600w, /src/img/souvlaki-1200.jpg 1200w"
-          sizes="(min-width: 1200px) 1136px, 100vw"
-          alt="Tres brochetas de souvlaki recién hechas sobre una tabla de olivo, con medio limón a la brasa y un cuenco de sal"
-          width="1200" height="896">
+        <picture>
+          <source media="(min-width: 1024px)" type="image/avif"
+            srcset="/src/img/souvlaki-wide.jpg?as=avif&width=800 800w, /src/img/souvlaki-wide.jpg?as=avif&width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 1024px)" type="image/webp"
+            srcset="/src/img/souvlaki-wide.jpg?as=webp&width=800 800w, /src/img/souvlaki-wide.jpg?as=webp&width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 1024px)"
+            srcset="/src/img/souvlaki-wide.jpg?width=800 800w, /src/img/souvlaki-wide.jpg?width=1200 1200w"
+            sizes="(min-width: 1200px) 1136px, 100vw" width="1200" height="600">
+          <source media="(min-width: 768px)" type="image/avif"
+            srcset="/src/img/souvlaki-1200.jpg?as=avif&width=800 800w, /src/img/souvlaki-1200.jpg?as=avif&width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source media="(min-width: 768px)" type="image/webp"
+            srcset="/src/img/souvlaki-1200.jpg?as=webp&width=800 800w, /src/img/souvlaki-1200.jpg?as=webp&width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source media="(min-width: 768px)"
+            srcset="/src/img/souvlaki-1200.jpg?width=800 800w, /src/img/souvlaki-1200.jpg?width=1200 1200w"
+            sizes="100vw" width="1200" height="896">
+          <source type="image/avif"
+            srcset="/src/img/souvlaki-square.jpg?as=avif&width=450 450w, /src/img/souvlaki-square.jpg?as=avif&width=896 896w"
+            sizes="100vw" width="896" height="896">
+          <source type="image/webp"
+            srcset="/src/img/souvlaki-square.jpg?as=webp&width=450 450w, /src/img/souvlaki-square.jpg?as=webp&width=896 896w"
+            sizes="100vw" width="896" height="896">
+          <img src="/src/img/souvlaki-square.jpg"
+            srcset="/src/img/souvlaki-square.jpg?width=450 450w, /src/img/souvlaki-square.jpg 896w"
+            sizes="100vw"
+            alt="Tres brochetas de souvlaki recién hechas sobre una tabla de olivo, con medio limón a la brasa y un cuenco de sal"
+            width="896" height="896">
+        </picture>
         <figcaption>Tres brochetas por ración, recién salidas de la brasa.</figcaption>
       </figure>
 
