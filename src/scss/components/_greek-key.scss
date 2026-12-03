@@ -16,3 +16,20 @@
   stroke-width: 3;
   stroke-linecap: square;
 }
+
+// The key draws itself once, one unit after another (about 2 s in total).
+// The path has pathLength="1", so a dash of 1 covers the whole unit.
+@media (prefers-reduced-motion: no-preference) {
+  .greek-key__svg use {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw-key 0.6s ease-out forwards;
+    animation-delay: calc(var(--i) * 0.15s);
+  }
+}
+
+@keyframes draw-key {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
